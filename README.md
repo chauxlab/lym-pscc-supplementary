@@ -2,6 +2,8 @@
 
 Supplementary material for a narrative critical review by Paola Britos, Alcides Chaux, prepared for submission to Lymphatics (MDPI).
 
+Archived version: https://doi.org/10.5281/zenodo.24953314
+
 | Path | Content |
 |---|---|
 | `./` | Supplementary Table S1: search equations by source and date, with counts |
