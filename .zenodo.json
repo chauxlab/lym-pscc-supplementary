@@ -1,0 +1,17 @@
+{
+  "upload_type": "dataset",
+  "title": "Supplementary material: Lymphovascular Invasion and Lymphatic Remodeling in Penile Squamous Cell Carcinoma: What Has Been Measured?",
+  "description": "Supplementary material for a narrative critical review by Paola Britos, Alcides Chaux, prepared for submission to Lymphatics (MDPI). Search equations, evidence table, register of verified values, references and figures.",
+  "creators": [
+    {
+      "name": "Britos, Paola",
+      "affiliation": "ChauxLab Institute"
+    },
+    {
+      "name": "Chaux, Alcides",
+      "affiliation": "ChauxLab Institute"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
