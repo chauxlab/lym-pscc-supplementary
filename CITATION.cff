@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use these materials, please cite them as below.
+title: 'Supplementary material: Lymphovascular Invasion and Lymphatic Remodeling in Penile Squamous Cell Carcinoma: What Has Been Measured?'
+type: dataset
+authors:
+- family-names: Britos
+  given-names: Paola
+  affiliation: ChauxLab Institute
+- family-names: Chaux
+  given-names: Alcides
+  affiliation: ChauxLab Institute
+license: CC-BY-4.0

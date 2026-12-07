@@ -1,0 +1,86 @@
+study_id,year,doi,pmid,title,cited_in_review,full_text_access
+E-001,2011,10.1016/j.humpath.2010.12.020,21497368,D2-40 immunoreactivity in penile squamous cell carcinoma: a marker of aggressiveness.,yes,full text
+E-002,2018,10.1016/j.euf.2017.02.009,28753861,E2F1 Signalling is Predictive of Chemoresistance and Lymphogenic Metastasis in Penile Cancer: A Pilot Functional Study Reveals New Prognostic Biomarkers.,yes,full text
+E-003,2015,10.1016/j.prp.2015.05.007,26092595,A switch from epithelial to mesenchymal properties correlates with lymphovascular invasion in squamous cell carcinoma of the penis.,yes,full text
+E-004,2026,10.1002/advs.202503894,41637545,Decoding the Cellular Heterogeneity and Malignant Progression of Human Penile Squamous Cell Carcinoma by Single-Cell RNA Sequencing.,yes,full text
+E-005,2025,10.1016/j.isci.2025.111765,39925432,Single-cell and spatial transcriptomics reveal pre-metastatic subsets and therapeutic targets in penile carcinoma.,yes,full text
+E-006,2024,10.1002/cam4.70025,,Altered tumor microenvironment heterogeneity of penile cancer during progression from non‐lymphatic to lymphatic metastasis,yes,full text
+E-007,2016,10.14670/hh-11-675,26452171,Concordance of lymphovascular invasion diagnosed in penile carcinoma with and without the immunohistochemical markers ERG and CD31.,yes,full text
+E-008,2005,10.1002/cncr.21076,15856474,Lymphatic and vascular embolizations are independent predictive variables of inguinal lymph node involvement in patients with squamous cell carcinoma of the penis: Gruppo Uro-Oncologico del Nord Est (Northeast Uro-Oncological Group) Penile Cancer data base data.,yes,full text
+E-009,1996,10.1016/s0022-5347(01)65471-5,8863559,Prognostic factors in carcinoma of the penis: multivariate analysis of 145 patients treated with amputation and lymphadenectomy.,yes,full text
+E-010,2001,10.1016/s0022-5347(05)66450-6,11257655,"Tumor stage, vascular invasion and the percentage of poorly differentiated cancer: independent prognosticators for inguinal lymph node metastasis in penile squamous cancer.",yes,full text
+E-011,2001,10.1038/modpathol.3880419,11598165,Predicting cancer progression in patients with penile squamous cell carcinoma: the importance of depth of invasion and vascular invasion.,yes,full text
+E-012,2006,10.1016/j.urology.2006.01.050,16844455,Front pattern of invasion in squamous cell carcinoma of the penis: new prognostic factor for predicting risk of lymph node metastases.,yes,full text
+E-013,2008,10.1016/j.juro.2008.06.028,18707720,Prognostic factors in invasive squamous cell carcinoma of the penis: analysis of 196 patients treated at the Brazilian National Cancer Institute.,yes,full text
+E-014,2010,10.1016/j.eururo.2010.08.015,20800339,Prognostic factors for occult inguinal lymph node involvement in penile carcinoma and assessment of the high-risk EAU subgroup: a two-institution analysis of 342 clinically node-negative patients.,yes,full text
+E-015,2006,10.1016/s0022-5347(05)01003-7,16600735,Nomogram predictive of pathological inguinal lymph node involvement in patients with squamous cell carcinoma of the penis.,no,full text
+E-016,2010,10.1016/j.juro.2010.03.145,20620414,Development and evaluation of a nomogram to predict inguinal lymph node metastasis in patients with penile cancer and clinically negative lymph nodes.,yes,full text
+E-017,2021,10.1016/j.urology.2021.02.019,33636210,Contemporary Incidence and Predictors of Occult Inguinal Lymph Node Metastases in Men With Clinically Node-negative (cN0) Penile Cancer.,yes,full text
+E-018,2016,10.1016/j.urology.2016.06.033,27450944,Predictors of Nodal Upstaging in Clinical Node Negative Patients With Penile Carcinoma: A National Cancer Database Analysis.,yes,full text
+E-019,2022,10.1007/s00432-022-04012-2,35411405,Lymphovascular and perineural invasion are risk factors for inguinal lymph node metastases in men with T1G2 penile cancer.,yes,full text
+E-020,2025,10.23736/s2724-6051.24.05938-x,39494945,Validation of lymphovascular invasion as a predictor of lymph-node invasion in squamous cell carcinoma of the penis.,yes,full text
+E-021,2025,10.1016/j.clgc.2025.102320,40101354,Lymphovascular Invasion Predicts Cancer-specific Mortality in Penile Localized Squamous Cell Carcinoma.,yes,full text
+E-022,2019,10.1186/s12885-019-5714-1,31113402,Prognostic value of lymphovascular invasion in patients with squamous cell carcinoma of the penis following surgery.,yes,full text
+E-023,2013,10.1016/j.urolonc.2012.01.017,22421354,"Clear-cell differentiation and lymphatic invasion, but not the revised TNM classification, predict lymph node metastases in pT1 penile cancer: a clinicopathologic study of 76 patients from a low incidence area.",yes,full text
+E-024,2018,10.1186/s40880-018-0340-x,30470255,A modified clinicopathological tumor staging system for survival prediction of patients with penile cancer.,yes,full text
+E-025,2024,10.1016/j.clgc.2024.102127,38918085,The Prognostic Value of Human Papillomavirus Status in Penile Cancer: Outcomes From a Norwegian Cohort Study.,yes,full text
+E-026,2026,10.1016/j.urolonc.2026.111060,41833456,A simple scoring system for predicting inguinal lymph node involvement and survival in patients with penile squamous cell carcinoma.,yes,full text
+E-027,2023,10.4103/iju.iju_162_22,36824107,Comparing T2-T3 staging of penile cancer according to the American Joint Committee on cancer 8<sup>th</sup> edition with two modified staging systems in predicting survival outcome: A single-center experience.,no,full text
+E-028,2024,10.1016/j.clgc.2024.102117,38820999,Enhanced Prognostic Factors for Disease-Free Survival in Penile Squamous Cell Carcinoma: Insights From Songklanagarind Hospital.,yes,full text
+E-029,2020,10.1055/s-0039-1697997,,Prognostic Factors for Inguinal Lymph Node Involvement and Tumor Recurrence in Squamous Cell Carcinoma of the Penis,yes,full text
+E-030,2023,10.51542/ijscia.v4i5.2,,"Survival Analysis of Primary Tumor Staging (T), Lymph Node Status (N), Tumor Grading, Cell Subtype, Lymphovascular Invasion Status, and Preoperative Neutrophil-Lymphocyte Ratio Values in Penile Cancer",yes,full text
+E-031,2008,10.1016/j.urology.2007.09.055,18308113,How accurately do Solsona and European Association of Urology risk groups predict for risk of lymph node metastases in patients with squamous cell carcinoma of the penis?,yes,full text
+E-032,2019,10.1590/s1677-5538.ibju.2018.0756,31136111,External validation of nomogram to predict inguinal lymph node metastasis in patients with penile cancer and clinically negative lymph nodes.,yes,full text
+E-033,2026,10.1016/j.clgc.2026.102606,42468186,Predicting Pelvic Lymph-Node Metastasis in Carcinoma Penis: A Meta-Analysis of Retrospective Studies.,yes,full text
+E-034,2026,10.3390/cancers18060952,41899554,Prognostic Factors of Survival in Patients with Surgically Treated Penile Squamous Cell Carcinoma: A Retrospective Cohort Analysis.,yes,full text
+E-035,2009,10.1097/pas.0b013e31819d17eb,19384188,The prognostic index: a useful pathologic guide for prediction of nodal metastases and survival in penile squamous cell carcinoma.,yes,full text
+E-036,2011,10.1016/j.urolonc.2009.10.014,20060332,"Squamous cell carcinoma of the penis: predicting nodal metastases by histologic grade, pattern of invasion and clinical examination.",yes,full text
+E-037,2001,,11342906,Prospective validation of the association of local tumor stage and grade as a predictive factor for occult lymph node micrometastasis in patients with penile carcinoma and clinically negative inguinal lymph nodes.,yes,full text
+E-038,2025,10.1007/s00428-024-03916-3,39251424,New histological risk grading system for prediction of lymph node metastasis in patients with penile cancer.,yes,full text
+E-039,2019,10.1016/j.pathol.2019.08.003,31635947,Histopathological risk scoring system as a tool for predicting lymph nodal metastasis in penile squamous cell carcinoma.,yes,full text
+E-040,2025,10.1016/j.urolonc.2024.11.014,39672688,Prospective validation of clino-radio-pathological risk scoring system (CRiSS) for prediction of inguinal lymph-nodes metastasis in squamous cell carcinoma of penis.,yes,full text
+E-041,2021,10.3389/fonc.2021.675565,34221993,Development and Validation of a Nomogram for the Prediction of Inguinal Lymph Node Metastasis Extranodal Extension in Penile Cancer.,yes,full text
+E-042,2025,10.1016/j.anndiagpath.2025.152526,40669117,Association of tumor budding with prognostic factors and lymph node metastasis in penile cancer: A prospective cohort of 218 cases.,yes,full text
+E-043,2002,10.1016/s0022-5347(05)64836-7,12050497,p53 as a new prognostic factor for lymph node metastasis in penile carcinoma: analysis of 82 patients treated with amputation and bilateral lymphadenectomy.,yes,full text
+E-044,2006,10.1016/j.urology.2005.10.026,16566971,"E-cadherin, MMP-2, and MMP-9 as prognostic markers in penile cancer: analysis of 125 patients.",yes,full text
+E-045,2021,10.1016/j.clgc.2021.07.001,34348854,p53 and p16ink4a As Predictive and Prognostic Biomarkers for Nodal metastasis and Survival in A Contemporary Cohort of Penile Squamous Cell Carcinoma.,yes,full text
+E-046,2016,10.1016/j.clgc.2015.12.019,26794389,Clinical Significance of p53 and p16(ink4a) Status in a Contemporary North American Penile Carcinoma Cohort.,yes,full text
+E-047,2023,10.1016/j.pathol.2023.03.010,37316384,"Immune cell infiltration, tumour budding, and the p53 expression pattern are important predictors in penile squamous cell carcinoma: a retrospective study of 152 cases.",yes,full text
+E-048,2026,10.6004/jnccn.2026.7025,42425150,Prognostic Role of PD-L1 in Penile Squamous Cell Carcinoma: A Systematic Review and Meta-Analysis.,yes,full text
+E-049,2017,10.1016/j.juro.2016.09.088,27697578,Expression of Programmed Death Ligand 1 in Penile Cancer is of Prognostic Value and Associated with HPV Status.,yes,full text
+E-050,2022,10.3390/ijms23137103,,miRNA and mRNA Expression Profiles Associated with Lymph Node Metastasis and Prognosis in Penile Carcinoma,yes,full text
+E-051,2026,10.1093/oncolo/oyag319,42658002,Paired genomic profiling of primary tumor and lymph-node metastases identifies candidate prognostic features in penile squamous cell carcinoma.,yes,full text
+E-052,2021,10.3389/fonc.2021.641869,,Correlation Between the Evolution of Somatic Alterations During Lymphatic Metastasis and Clinical Outcome in Penile Squamous Cell Carcinoma,yes,full text
+E-053,2020,10.3390/cancers12071796,32635549,Immunophenotypes Based on the Tumor Immune Microenvironment Allow for Unsupervised Penile Cancer Patient Stratification.,yes,full text
+E-054,2013,10.1590/s1677-5538.ibju.2013.04.12,24054382,"Human Papilloma Virus: Prevalence, distribution and predictive value to lymphatic metastasis in penile carcinoma.",yes,full text
+E-055,2026,10.3390/cancers18091350,42122146,Histological and Molecular Evaluation of HPV in Primary Tumors and Lymph Node Metastases of Penile Cancer.,yes,full text
+E-056,2018,10.1016/j.urology.2018.03.056,30031830,The Prognostic Value of PIK3CA Copy Number Gain in Penile Cancer.,yes,full text
+E-057,2019,10.2147/cmar.s206579,31372046,Predictors of inguinal lymph node metastasis in penile cancer patients: a meta-analysis of retrospective studies.,yes,full text
+E-058,2026,10.1016/j.eururo.2026.03.022,42049595,European Association of Urology and American Society of Clinical Oncology Guidelines on Penile Cancer: A Summary of the 2026 Guidelines Update.,yes,full text
+E-059,2010,10.1016/j.oraloncology.2010.02.014,20308006,Primary tumor induces sentinel lymph node lymphangiogenesis in oral squamous cell carcinoma.,yes,full text
+E-060,2015,10.1371/journal.pone.0144056,26630663,Primary Tumor-Secreted Lymphangiogenic Factors Induce Pre-Metastatic Lymphvascular Niche Formation at Sentinel Lymph Nodes in Oral Squamous Cell Carcinoma.,yes,full text
+E-061,2021,10.1007/s10456-020-09766-2,33484377,A novel lymphatic pattern promotes metastasis of cervical cancer in a hypoxic tumour-associated macrophage-dependent manner.,yes,full text
+E-062,2021,10.1002/1878-0261.12837,33124726,Periostin+ cancer-associated fibroblasts promote lymph node metastasis by impairing the lymphatic endothelial barriers in cervical squamous cell carcinoma.,yes,full text
+E-063,2021,10.1016/j.omto.2021.09.003,34729394,Exosomal and intracellular miR-320b promotes lymphatic metastasis in esophageal squamous cell carcinoma.,yes,full text
+E-064,2023,10.1002/cam4.6078,37184125,Downregulation of miR-100-5p in cancer-associated fibroblast-derived exosomes facilitates lymphangiogenesis in esophageal squamous cell carcinoma.,yes,full text
+E-065,2024,10.1007/s13402-024-00976-0,39141315,ZNF468-mediated epigenetic upregulation of VEGF-C facilitates lymphangiogenesis and lymphatic metastasis in ESCC via PI3K/Akt and ERK1/2 signaling pathways.,yes,full text
+E-066,2026,10.1016/j.tranon.2026.103135,43110665,ZNF750 loss as a biomarker for VEGFR3 inhibitor sensitivity in esophageal squamous cell carcinoma with lymphatic metastasis.,yes,full text
+E-067,2011,10.1038/jid.2010.266,20827282,The human cutaneous squamous cell carcinoma microenvironment is characterized by increased lymphatic density and enhanced expression of macrophage-derived VEGF-C.,no,full text
+E-068,2021,10.18632/oncotarget.27915,33868585,Mutually exclusive lymphangiogenesis or perineural infiltration in human skin squamous-cell carcinoma.,no,full text
+E-069,2014,10.14402/jkamprs.2014.36.3.85,27489817,Metastasis via Peritumoral Lymphatic Dilation in Oral Squamous Cell Carcinoma.,yes,full text
+E-070,2008,10.1111/j.1440-1827.2008.02279.x,18801080,Intratumoral lymphangiogenesis of esophageal squamous cell carcinoma and relationship with regulatory factors and prognosis.,yes,full text
+E-071,2005,10.1158/1078-0432.ccr-05-1238,16322297,Peritumoral lymphatic vessel density and vascular endothelial growth factor C expression in early-stage squamous cell carcinoma of the uterine cervix.,yes,full text
+E-072,2010,10.3109/00313025.2010.522174,21080871,Tumour expression of lymphangiogenic growth factors but not lymphatic vessel density is implicated in human cervical cancer progression.,yes,full text
+E-073,2013,,24031149,"Lymphatic Vessel Density and Vascular Endothelial Growth Factor Expression in Squamous Cell Carcinomas of Lip and Oral Cavity: A Clinicopathological Analysis with Immunohistochemistry Using Antibodies to D2-40, VEGF-C and VEGF-D.",yes,full text
+E-074,2022,10.3390/ijms23179793,36077194,Proliferating Lymphatic Endothelial Cells as a Prognostic Marker in Head and Neck Squamous Cell Carcinoma.,no,full text
+E-075,2008,10.1369/jhc.2008.950790,18505934,Immunohistochemical method identifies lymphovascular invasion in a majority of oral squamous cell carcinomas and discriminates between blood and lymphatic vessel invasion.,yes,full text
+E-076,2006,10.1016/j.gassur.2006.01.009,16843872,Overexpression of vascular endothelial growth factor-C correlates with lymph node micrometastasis in submucosal esophageal cancer.,no,full text
+E-077,2008,10.1097/pas.0b013e3181816083,18779725,Lymphovascular invasion in colorectal cancer: an interobserver variability study.,yes,full text
+E-078,2013,10.4132/koreanjpathol.2013.47.4.355,24009631,ERG Immunohistochemistry as an Endothelial Marker for Assessing Lymphovascular Invasion.,yes,full text
+E-079,2012,10.1038/modpathol.2011.138,22020194,The extent of retraction clefts correlates with lymphatic vessel density and VEGF-C expression and predicts nodal metastasis and poor prognosis in early-stage breast carcinoma.,yes,full text
+E-080,2009,10.1111/j.1464-410x.2009.08365.x,19220258,Lymphatic spread in squamous cell carcinoma of the penis is independent of elevated lymph vessel density.,yes,abstract only (approved exception)
+E-081,2008,,,Role of vascular endothelial growth factor-C and vascular endothelial growth factor receptor-3 in lymphatic metastasis of penis squamous cell carcinoma,yes,abstract only (approved exception)
+E-082,2021,10.1590/s1677-5538.ibju.2020.0959,33650835,Prognostic predictors of lymph node metastasis in penile cancer: a systematic review.,yes,full text
+E-083,2026,10.21037/tau-2025-742,41971128,"Predicting inguinal lymph node metastasis in penile squamous cell carcinoma, from imaging, molecular biomarkers to multimodal AI: a narrative review.",yes,full text
+E-084,2026,10.3389/fonc.2026.1890741,42558427,From biology to morphology and treatment: the current role of pathology in penile cancer - a narrative review.,yes,full text
+E-085,2025,10.1016/j.path.2024.12.001,39890300,Molecular Pathology and Biomarkers of Penile Squamous Cell Carcinoma: Implications for Classification and Management.,yes,full text
