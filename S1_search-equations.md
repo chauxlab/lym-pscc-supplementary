@@ -88,13 +88,13 @@ These searches checked whether a review on lymphatic vessels in penile carcinoma
 
 F1-02 and F1-06 were the only searches of this step limited by date.
 
-## S1.8. Update searches (6 December 2026)
+## S1.8. Update searches (9 December 2026)
 
 | Source | Equation | Limits | Records |
 |---|---|---|---|
-| PubMed | `("Penile Neoplasms"[mh] OR ((penile[tiab] OR penis[tiab]) AND (carcinoma[tiab] OR cancer[tiab]))) AND (lymph*[tiab] OR nodal[tiab])` | entry date 1 to 6 December 2026 | 2; neither concerns lymphatic vessels or LVI (a systematic review of a hybrid sentinel-node tracer across tumor types and a scoping review of nodal imaging criteria) |
-| PubMed | `(penile[tiab] OR penis[tiab] OR "Penile Neoplasms"[mh]) AND (lymphangiogen*[tiab] OR "lymphatic vessel*"[tiab] OR lymphovascular[tiab] OR D2-40[tiab] OR podoplanin[tiab] OR VEGF-C[tiab] OR "vascular invasion"[tiab])` | entry date 1 to 6 December 2026 | 0 |
-| Europe PMC | `(TITLE_ABS:"penile" OR TITLE_ABS:"penis") AND (TITLE_ABS:"carcinoma" OR TITLE_ABS:"cancer") AND (TITLE_ABS:"lymphangiogenesis" OR TITLE_ABS:"lymphatic vessel" OR TITLE_ABS:"lymphovascular" OR TITLE_ABS:"lymphatic invasion" OR TITLE_ABS:"lymph node metastasis" OR TITLE_ABS:"nodal metastasis")` | creation date 1 to 6 December 2026 | 0 |
+| PubMed | `("Penile Neoplasms"[mh] OR ((penile[tiab] OR penis[tiab]) AND (carcinoma[tiab] OR cancer[tiab]))) AND (lymph*[tiab] OR nodal[tiab])` | entry date 1 to 9 December 2026 | 2; neither concerns lymphatic vessels or LVI (a systematic review of a hybrid sentinel-node tracer across tumor types and a scoping review of nodal imaging criteria) |
+| PubMed | `(penile[tiab] OR penis[tiab] OR "Penile Neoplasms"[mh]) AND (lymphangiogen*[tiab] OR "lymphatic vessel*"[tiab] OR lymphovascular[tiab] OR D2-40[tiab] OR podoplanin[tiab] OR VEGF-C[tiab] OR "vascular invasion"[tiab])` | entry date 1 to 9 December 2026 | 0 |
+| Europe PMC | `(TITLE_ABS:"penile" OR TITLE_ABS:"penis") AND (TITLE_ABS:"carcinoma" OR TITLE_ABS:"cancer") AND (TITLE_ABS:"lymphangiogenesis" OR TITLE_ABS:"lymphatic vessel" OR TITLE_ABS:"lymphovascular" OR TITLE_ABS:"lymphatic invasion" OR TITLE_ABS:"lymph node metastasis" OR TITLE_ABS:"nodal metastasis")` | creation date 1 to 9 December 2026 | 0 |
 
-Corrections and retractions were checked again on 6 December 2026 through Crossref for the cited studies with a DOI recorded there; no correction or retraction was added since 1 December. Three records are not in Crossref or have no DOI (one DOI of the cited set, one study without DOI, and the study in Chinese).
+Corrections and retractions were checked again on 9 December 2026 through Crossref for the cited studies with a DOI recorded there; no correction or retraction was added since 1 December. Three records are not in Crossref or have no DOI (one DOI of the cited set, one study without DOI, and the study in Chinese).
 
